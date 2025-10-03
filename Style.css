@@ -1,0 +1,49 @@
+body{
+    background-image: url(black-low-poly-geometric-background.jpg);
+}
+
+h1{
+    color:white;
+    text-align: center;
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+.logo{
+    width: 180px;
+    position:relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 60px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 60px;
+}
+
+.item{
+    background-color: rgb(230, 230, 230);
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.item  i{
+  font-size: 120px;
+  color: #d4ba24;
+}
+
+.item .item-text h3{
+    font-size: 28px;
+    color: #d4ba24;
+}
